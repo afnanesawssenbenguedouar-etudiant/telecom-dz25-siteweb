@@ -1,0 +1,196 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F0F7FC;
+    color: #102A43;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Image de fond de la page d'accueil */
+.accueil {
+    min-height: 100vh;
+    background-image: linear-gradient(
+        rgba(0, 20, 50, 0.5),
+        rgba(0, 20, 50, 0.5)
+    ), url("images/telecom.jpg");
+}
+
+.accueil h1,
+.accueil h2,
+.accueil p {
+    color: white;
+}
+
+.accueil h1 {
+    font-size: 40px;
+}
+
+/* Les titres */
+h1 {
+    color: #102A43;
+    text-align: center;
+}
+
+h2 {
+    color: #0077B6;
+}
+
+h3 {
+    color: #102A43;
+}
+
+p {
+    font-size: 17px;
+}
+
+/* Les tableaux */
+table {
+    margin: auto;
+    background-color: white;
+    border-radius: 12px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+td, th {
+    padding: 15px;
+    border: 1px solid #DCE8F0;
+}
+
+th {
+    background-color: #102A43;
+    color: white;
+}
+
+/* Les liens */
+a {
+    color: #0077B6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #00B4D8;
+}
+
+/* Le menu principal */
+.accueil td:hover {
+    background-color: #DCEFFC;
+}
+
+/* Les images */
+img {
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Les lignes de séparation */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #CBDCE8;
+    margin: 25px 0;
+}
+
+/* Les boutons */
+button {
+    background-color: #0077B6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #102A43;
+}
+
+.centre {
+    text-align: center;
+}
+
+/* Les specialites Master */
+
+.specialites {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.carte {
+    background-color: white;
+    width: 40%;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px #00000020;
+}
+
+/* Les images des cartes */
+
+.carte img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Les liens sous forme de boutons */
+
+.carte a {
+    display: inline-block;
+    background-color: #0077B6;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+}
+
+/* Effet au passage de la souris */
+
+.carte:hover {
+    box-shadow: 0 6px 20px #00000030;
+}
+
+.carte a:hover {
+    background-color: #102A43;
+}
+
+/* Pied de page */
+
+footer {
+    background-color: #102A43;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin-top: 250px;
+    border-radius: 5px;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 2px;
+}
+
+
+.titre-metiers {
+    background-color: #0077B6;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.titre-secteurs {
+    background-color: #008C95;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.carte ul {
+    text-align: left;
+}
